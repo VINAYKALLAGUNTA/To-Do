@@ -1,20 +1,105 @@
-<<<<<<< HEAD
-# React + Vite
+# 📌 Todo React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Todo application** built using **React.js** that helps users manage daily tasks efficiently. Users can add, delete, and track tasks easily with a clean user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- ✅ Add new tasks  
+- 🗑 Delete tasks  
+- 📋 View task list instantly  
+- ⚡ Fast and responsive UI  
+- 📱 Mobile-friendly design  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# To-Do-List
->>>>>>> 202e28ce9600c3227c6d4c037ef8596a0d02ccc5
+- **Frontend:** React.js  
+- **Styling:** CSS / Tailwind CSS  
+- **Build Tool:** Vite  
+- **Version Control:** Git & GitHub  
+
+---
+
+## 📂 Project Structure
+
+todo-react
+│
+├── src
+│ ├── components
+│ ├── App.jsx
+│ ├── main.jsx
+│
+├── public
+├── package.json
+└── README.md
+
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone Repository
+```bash
+git clone https://github.com/YOUR_USERNAME/todo-react.git
+2️⃣ Navigate to Project Folder
+cd todo-react
+
+3️⃣ Install Dependencies
+npm install
+
+4️⃣ Run Project
+npm run dev
+
+
+The app will run on:
+
+http://localhost:5173
+
+📸 Screenshots
+
+Add screenshots here
+
+🎯 Future Improvements
+
+✏ Edit task feature
+
+🌙 Dark mode
+
+☁ Save tasks in database
+
+🔐 User authentication
+
+🤝 Contributing
+
+Contributions are welcome!
+Feel free to fork this repository and submit a pull request.
+
+👨‍💻 Author
+
+Vinay
+GitHub: https://github.com/YOUR_USERNAME
+
+⭐ Support
+
+If you like this project, please ⭐ the repository.
+
+
+---
+
+### ✅ What to Do Now
+1. Open `README.md`
+2. Paste this code
+3. Replace `YOUR_USERNAME` with your GitHub username
+4. Commit & push
+
+If you want, I can:
+- Add **badges** (React, Vite, GitHub)
+- Add **Live Demo** section
+- Make it **resume-ready README**
+
+Just say 👍
+
+
